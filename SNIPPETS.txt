@@ -1,0 +1,10 @@
+###########
+#Home page#
+###########
+
+<div class="text-center">
+    <h1 class="display-4">Pokemon overview</h1>
+    <ul class="list-group">
+         <li class="list-group-item">Pokemon name - type (level x)</li>
+    </ul>
+</div>
