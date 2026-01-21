@@ -2,4 +2,14 @@
     ViewData["Title"] = "Home Page";
 }
 
-@* TODO use a snippet from SNIPPETS.txt *@
+@using PokemonApp.Domain;
+@model IEnumerable<Pokemon>
+<div class="text-center">
+    <h1 class="display-4">Pokemon overview</h1>
+    <ul class="list-group">
+        @foreach (var pokemon in Model)
+        {
+            <li class="list-group-item">@pokemon.Name - @pokemon.Type (level @pokemon.Level)</li>
+        }
+    </ul>
+</div>

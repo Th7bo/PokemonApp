@@ -1,4 +1,5 @@
 using Microsoft.EntityFrameworkCore;
+using PokemonApp.AppLogic;
 using PokemonApp.Infrastructure;
 
 namespace PokemonApp.Web
@@ -14,6 +15,8 @@ namespace PokemonApp.Web
 
             builder.Services.AddDbContext<PokemonDbContext>(options =>
                 options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
+
+            builder.Services.AddScoped<IPokemonRepository, PokemonDbRepository>();
 
             var app = builder.Build();
 
